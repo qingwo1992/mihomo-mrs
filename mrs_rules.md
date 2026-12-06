@@ -1,6 +1,6 @@
 # MRS Ruleset Links (Always Latest)
 
-Generated at: 2026-11-29 07:00:22+00:00
+Generated at: 2026-12-06 07:07:02+00:00
 
 ```yaml
 - RULE-SET,Pinterest_domain,🚀 国外流量
@@ -13,7 +13,6 @@ Generated at: 2026-11-29 07:00:22+00:00
 - RULE-SET,Claude_other,🧚 AI
 - RULE-SET,AI_domain,🧚 AI
 - RULE-SET,AI_ipcidr,🧚 AI
-- RULE-SET,AI_other,🧚 AI
 - RULE-SET,Custom_Direct_domain,🎯 国内流量
 - RULE-SET,Custom_Direct_ipcidr,🎯 国内流量
 - RULE-SET,Custom_Direct_other,🎯 国内流量
